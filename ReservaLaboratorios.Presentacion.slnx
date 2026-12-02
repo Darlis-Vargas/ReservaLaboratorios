@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="ReservaLaboratorios.Datos/ReservaLaboratorios.Datos.csproj" />
+  <Project Path="ReservaLaboratorios.Negocio/ReservaLaboratorios.Negocio.csproj" />
+  <Project Path="ReservaLaboratorios.Presentacion/ReservaLaboratorios.Presentacion.csproj" />
+</Solution>
